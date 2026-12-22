@@ -1,4 +1,4 @@
-# flask-review
+# Flask Review Project (согласованный заголовок)
 
 Flask-приложение для лабораторной работы №2
 
